@@ -1,0 +1,656 @@
+[
+  {
+    "id": "a1",
+    "title": "Spirited Away",
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/d/db/Spirited_Away_Japanese_poster.png",
+    "description": "Sau khi vô tình lạc vào thế giới linh hồn, cô bé Chihiro phải tìm cách cứu cha mẹ và trở về thế giới loài người. Một câu chuyện thần tiên đầy hình ảnh giàu cảm xúc.",
+    "genres": ["Anime", "Fantasy", "Giả tưởng"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a2",
+    "title": "Your Name",
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/vi/3/32/Poster_phim_T%C3%AAn_b%E1%BA%A1n_l%C3%A0_g%C3%AC.jpg",
+    "description": "Hai thiếu niên bất ngờ hoán đổi thân xác, dần dần họ tìm hiểu cuộc sống nhau và một bí mật liên kết số phận của họ qua thời gian và không gian.",
+    "genres": ["Anime"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a3",
+    "title": "A Silent Voice",
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/3/32/A_Silent_Voice_Film_Poster.jpg",
+    "description": "Một câu chuyện cảm động về sự ăn năn và chuộc lỗi khi một cậu học sinh cố gắng làm hòa với cô bạn câm bị cậu từng bắt nạt.",
+    "genres": ["Anime"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a4",
+    "title": "Weathering With You",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BN2Q3Y2VhMGQtODRlZS00MzI0LThhYTAtMDE5ZTQwMjQ5NTQ2XkEyXkFqcGc@._V1_.jpg",
+    "description": "Một chàng trai trốn đến Tokyo gặp cô gái có khả năng điều khiển thời tiết; họ đối mặt với hậu quả khi dùng sức mạnh đó để thay đổi cuộc sống.",
+    "genres": ["Anime"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a6",
+    "title": "Howl's Moving Castle",
+    "posterUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYdJmn5fHvNtVYruP7j4Mj-F-38sULtAoXr6kGkUowXfsNuIt5ogJMyxNk_QfFfcNZgZpVekyroLR5QA8v9AwpatYtYf-zlGpd47sYW0s&s=10",
+    "description": "Câu chuyện về Sophie và pháp sư Howl, với lâu đài biết đi kỳ lạ, chứa đựng phép thuật, tình yêu và sự trưởng thành.",
+    "genres": ["Anime", "Fantasy", "Giả tưởng"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a8",
+    "title": "Ponyo",
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/vi/3/3f/Gake_no_Ue_no_Ponyo_poster.jpg",
+    "description": "Ponyo, một sinh vật biển nhỏ, khao khát trở thành con người và tạo nên hành trình dễ thương giữa biển và đất liền.",
+    "genres": ["Anime", "Fantasy", "Giả tưởng"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a9",
+    "title": "Castle in the Sky",
+    "posterUrl": "https://m.media-amazon.com/images/I/61HF9+B1NGL._AC_UF894,1000_QL80_.jpg",
+    "description": "Một cuộc phiêu lưu tìm thành phố bay Laputa, với kho báu bí ẩn và mối quan hệ giữa hai nhân vật chính trẻ tuổi.",
+    "genres": ["Anime", "Fantasy", "Giả tưởng"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a10",
+    "title": "Nausicaä of the Valley of the Wind",
+    "posterUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfL1qWojUpAxBGyQnTt6mwYyYxzJTHvrhLiJynBkGXBjamT02OEbnSwPILKT4xDpP9D_hE5Kavb5ZVyHAOWPOfmf1eGrgysqkqxYrz-w&s=10",
+    "description": "Nausicaä cố gắng bảo vệ thung lũng và hiểu biết về môi trường trong thế giới hậu tận thế, là lời kêu gọi bảo vệ thiên nhiên.",
+    "genres": ["Anime", "Fantasy", "Giả tưởng"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a11",
+    "title": "Grave of the Fireflies",
+    "posterUrl": "https://i0.wp.com/gkids.com/wp-content/uploads/2025/04/GF25_Posters_4_Grave_A-min.jpg?fit=1000%2C1480&ssl=1",
+    "description": "Một bộ phim bi kịch mô tả nỗi đau và sự đấu tranh sinh tồn của hai anh em trong thời chiến, đầy xúc động và ám ảnh.",
+    "genres": ["Anime"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a12",
+    "title": "Attack on Titan",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BZjliODY5MzQtMmViZC00MTZmLWFhMWMtMjMwM2I3OGY1MTRiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "description": "Con người phải sống trong thành lũy để chống lại Titan khổng lồ; câu chuyện xoay quanh bí ẩn về nguồn gốc và số phận nhân loại.",
+    "genres": ["Anime", "Action", "Hành động"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a14",
+    "title": "Jujutsu Kaisen",
+    "posterUrl": "https://static2.vieon.vn/vieplay-image/poster_v4/2022/04/20/z96eha0f_660x946-demonslayer.jpg",
+    "description": "Câu chuyện về các thuật sư trừ tà chiến đấu chống lại lời nguyền trong một thế giới hiện đại pha trộn siêu nhiên.",
+    "genres": ["Anime", "Action", "Hành động"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a15",
+    "title": "One Piece",
+    "posterUrl": "https://product.hstatic.net/200000343865/product/one-piece-107_bia_e52697dbac63439f93dc08c1aee9b6ff_master.jpg",
+    "description": "Cuộc phiêu lưu của băng hải tặc mơ ước tìm kho báu huyền thoại One Piece và hành trình trưởng thành của Luffy cùng đồng đội.",
+    "genres": ["Anime", "Action", "Hành động"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a16",
+    "title": "Naruto Shippuden",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNTk3MDA1ZjAtNTRhYS00YzNiLTgwOGEtYWRmYTQ3NjA0NTAwXkEyXkFqcGc@._V1_.jpg",
+    "description": "Naruto trưởng thành trở về để đối mặt thử thách lớn nhất, bảo vệ làng và tìm vị trí của mình trong thế giới ninja.",
+    "genres": ["Anime", "Action", "Hành động"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+
+  {
+    "id": "a31",
+    "title": "Overlord",
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/vi/b/b2/Overlord_poster.jpg",
+    "description": "Một game thủ ở lại trong phút cuối cùng trước khi game VRMMO đóng cửa thì phát hiện nhân vật của mình – ma pháp vương Ainz Ooal Gown – cùng cả NPC đã sống dậy trong một thế giới mới. Anh quyết định thăm dò thế giới này và xây dựng vương quốc của riêng mình.",
+    "genres": ["Anime", "Action", "Hành động"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a32",
+    "title": "That Time I Got Reincarnated as a Slime",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BOTczMjM3MDUtYmZjMC00YzZhLWE4ODQtNjg5YWU4NTJjNzY2XkEyXkFqcGc@._V1_QL75_UX190_CR0,2,190,281_.jpg",
+    "description": "Một nhân viên văn phòng bình thường chết đột ngột và tái sinh ở thế giới khác dưới hình dạng… slime. Với kỹ năng đặc biệt có thể nuốt và sao chép năng lực, cậu dần xây dựng một quốc gia quái vật yên bình và mạnh mẽ.",
+    "genres": ["Anime"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a33",
+    "title": "The Rising of the Shield Hero",
+    "posterUrl": "https://images.justwatch.com/poster/241519432/s718/the-rising-of-the-shield-hero.jpg",
+    "description": "Naofumi bị triệu hồi đến thế giới khác với vai trò là Khiên Dũng Sĩ, nhưng ngay từ đầu đã bị vu oan và phản bội. Từ kẻ bị cả vương quốc khinh thường, anh dần xây dựng lại danh tiếng cùng những đồng đội trung thành.",
+    "genres": ["Anime"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a34",
+    "title": "Black Clover",
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/vi/6/69/Black_Clover%2C_volume_1.jpg",
+    "description": "Asta sinh ra trong một thế giới mà ai cũng có ma pháp, nhưng bản thân lại không có chút phép thuật nào. Dù vậy, cậu nhận được một cuốn grimoire chống ma pháp và quyết tâm trở thành Ma pháp vương, vượt qua mọi định kiến.",
+    "genres": [
+      "Anime",
+      "Action",
+      "Hành động",
+      "Romance",
+      "Tình cảm",
+      "Drama",
+      "Bi kịch"
+    ],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a35",
+    "title": "Fairy Tail",
+    "posterUrl": "https://static2.vieon.vn/vieplay-image/poster_v4/2022/07/04/fn0d11ny_660x946-hoiphapsu-1.jpg",
+    "description": "Câu chuyện xoay quanh hội pháp sư Fairy Tail, nơi Natsu, Lucy và các thành viên thực hiện nhiệm vụ, chiến đấu bảo vệ đồng đội và viết nên những cuộc phiêu lưu đầy lửa, tình bạn và sự hy sinh.",
+    "genres": ["Anime", "Action", "Hành động"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a36",
+    "title": "Tokyo Ghoul",
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/vi/d/de/Tokyo_Kushu_volume_1_cover.jpg",
+    "description": "Sau một tai nạn, Kaneki trở thành bán Ghoul – nửa người nửa quỷ ăn thịt người. Cậu phải vật lộn để tồn tại giữa ranh giới con người và Ghoul, đồng thời giữ lấy nhân tính của mình trong thế giới tăm tối đầy bạo lực.",
+    "genres": ["Anime", "Action", "Hành động"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a37",
+    "title": "Parasyte: The Maxim",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMzg2YjA0NGYtYjQwMS00MDQyLWFlNWMtODVhNTBkYWIyNjE1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "description": "Khi sinh vật ký sinh xâm chiếm cơ thể con người, một con ký sinh chỉ chiếm được cánh tay phải của Shinichi. Cả hai buộc phải cùng chung sống, chiến đấu chống lại những ký sinh khác đang tàn sát loài người.",
+    "genres": ["Anime", "Action", "Hành động"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a38",
+    "title": "Erased",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BZWQ2YmI5NWMtZTY2Mi00MGUxLWFhMmEtYjVjZjMwOTNkOThjXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "description": "Satoru sở hữu năng lực quay ngược thời gian vài phút trước những tai nạn. Khi bị liên lụy vào một vụ án mạng, cậu bị đưa về thời thơ ấu và có cơ hội ngăn chặn chuỗi vụ bắt cóc – giết người từng ám ảnh mình.",
+    "genres": ["Anime"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a39",
+    "title": "Psycho-Pass",
+    "posterUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZBCtcB28IzVpWlt_eHvi575gwFJUJSF37cA&s",
+    "description": "Trong tương lai, hệ thống Sibyl đo được chỉ số tội phạm của mỗi người. Thanh tra Akane và đồng đội phải truy bắt tội phạm trước khi họ phạm tội, đồng thời đặt câu hỏi về công lý thật sự và tự do cá nhân.",
+    "genres": ["Anime", "Action", "Hành động"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a40",
+    "title": "Monster",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BZGY2OTcxYWItZDgxNi00Y2E1LTk0YTgtZDcwZjZkNzU4OTJjXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "description": "Bác sĩ thiên tài Tenma cứu sống một cậu bé thay vì thị trưởng, nhưng sau này cậu bé lớn lên trở thành kẻ sát nhân tàn ác. Tenma lên đường truy đuổi ‘con quái vật’ mà chính mình đã cứu, trong hành trình đầy ám ảnh và triết lý.",
+    "genres": ["Anime", "Action", "Hành động"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a41",
+    "title": "Vinland Saga",
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/vi/5/51/Vinland_Saga_volume_01_cover.jpg",
+    "description": "Thorfinn, một chiến binh trẻ người Viking, nuôi mối thù sâu nặng với kẻ đã giết cha mình. Trong hành trình trả thù, cậu dần đối mặt với ý nghĩa của chiến tranh, tự do và lý tưởng về vùng đất hòa bình mang tên Vinland.",
+    "genres": ["Anime", "Action", "Hành động"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a42",
+    "title": "Made in Abyss",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BZjM4ODA5YTktNjliMC00NzI5LTk3ZTctZWYyYWEyNTJhMmQzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "description": "Riko và cậu bé người máy Reg lao xuống Abyss – một hố sâu khổng lồ đầy di tích và sinh vật bí ẩn – để tìm mẹ của Riko. Càng xuống sâu, họ càng đối mặt với những bí mật tàn nhẫn và cái giá khủng khiếp cho mỗi tầng vực.",
+    "genres": ["Anime", "Slice of Life", "Đời thường"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a43",
+    "title": "Violet Evergarden",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMWUwNDFiNjQtYjQ0MC00MTcxLWE0MGQtNTdkYTlhZGU2NDFmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "description": "Violet, cựu binh sĩ từng chỉ biết chiến đấu, trở thành ‘búp bê ghi chép’ viết thư thuê cho người khác. Thông qua những lá thư và câu chuyện của khách hàng, cô dần học cách hiểu cảm xúc và lời nói ‘anh yêu em’.",
+    "genres": ["Anime", "Slice of Life", "Đời thường", "Fantasy", "Giả tưởng"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a44",
+    "title": "Clannad: After Story",
+    "posterUrl": "https://m.media-amazon.com/images/I/71U9G-gnhVL._AC_UF894,1000_QL80_.jpg",
+    "description": "Tiếp nối Clannad, After Story kể về cuộc sống hôn nhân và gia đình của Tomoya và Nagisa, cùng những khó khăn, mất mát và hy vọng. Bộ phim là hành trình trưởng thành đầy nước mắt về tình thân và sự tha thứ.",
+    "genres": ["Anime", "Romance", "Tình cảm", "Drama", "Bi kịch"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a45",
+    "title": "Toradora!",
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/vi/c/cd/Toradora%21_light_novel_volume_1_cover.jpg",
+    "description": "Ryuji mặt dữ nhưng hiền lành và Taiga ‘hổ nhỏ’ nóng nảy bắt tay nhau giúp người kia tán crush của mình. Trong quá trình đó, họ dần nhận ra cảm xúc thật sự không nằm ở nơi mình nghĩ ban đầu.",
+    "genres": ["Anime", "Romance", "Tình cảm", "Drama", "Bi kịch"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a46",
+    "title": "K-On!",
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/vi/c/cd/Toradora%21_light_novel_volume_1_cover.jpg",
+    "description": "Một nhóm nữ sinh lập câu lạc bộ nhạc nhẹ và dần trở thành ban nhạc ‘After School Tea Time’. Bộ phim tràn ngập những khoảnh khắc đời thường, âm nhạc đáng yêu và tình bạn trong sáng thời cấp ba.",
+    "genres": ["Anime"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a47",
+    "title": "Your Lie in April",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BZGMyYmFmNzgtMWQ4NS00MWE2LTg4YmEtZGY1MTBiODE0YmE5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "description": "Kousei, thần đồng piano đánh mất khả năng nghe tiếng đàn của chính mình sau cú sốc gia đình. Cuộc gặp gỡ với cô violinist tự do Kaori đã kéo cậu trở lại với âm nhạc, nhưng cũng mang đến một sự thật đầy đau lòng.",
+    "genres": ["Anime", "Romance", "Tình cảm", "Drama", "Bi kịch"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a48",
+    "title": "Horimiya",
+    "posterUrl": "https://product.hstatic.net/200000287623/product/horimiya_16_ban_thuong_dac_biet_-_bia_1_a6d74ed71ac84657acacbffd3f39a080_master.jpg",
+    "description": "Hori ở trường là học sinh gương mẫu, còn Miyamura trông như mọt sách trầm lặng. Ngoài đời, cả hai lại có một ‘phiên bản’ hoàn toàn khác. Họ dần mở lòng và xây dựng một mối quan hệ nhẹ nhàng nhưng chân thành.",
+    "genres": ["Anime", "Romance", "Tình cảm", "Drama", "Bi kịch"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a49",
+    "title": "Fruits Basket",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BYzIxYmRiYTQtODI3Zi00ODdkLWIwOTMtNWZiNjAwZjNlYjY5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "description": "Tohru tình cờ sống chung với gia tộc Soma, những người bị nguyền rủa sẽ biến thành con giáp khi ôm người khác phái. Cô dần chữa lành những tổn thương trong gia đình ấy bằng sự ấm áp và kiên nhẫn của mình.",
+    "genres": ["Anime", "Romance", "Tình cảm", "Drama", "Bi kịch"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a50",
+    "title": "Kaguya-sama: Love Is War",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMTM1ZWViNWMtZWY2ZC00YmYyLTk1ZGEtMzRjOWI2YTM1OTI3XkEyXkFqcGc@._V1_.jpg",
+    "description": "Kaguya và Shirogane là hai thiên tài đứng đầu hội học sinh, đều thích đối phương nhưng không ai chịu tỏ tình trước. Họ biến tình yêu thành ‘chiến tranh trí tuệ’, tìm đủ mọi cách để bắt người kia chủ động nói lời yêu.",
+    "genres": ["Anime", "Romance", "Tình cảm", "Drama", "Bi kịch"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+
+  {
+    "id": "a51",
+    "title": "Rent-A-Girlfriend",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNThiMDM2MTktNGMwYi00NTY3LWEyMzQtNDg1NDBlYWIwYTU3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "description": "Sau khi bị bạn gái chia tay, Kazuya thuê bạn gái dịch vụ để lấp khoảng trống và gặp Chizuru. Từ mối quan hệ giả dối, hai người bị cuốn vào hàng loạt tình huống dở khóc dở cười với gia đình và bạn bè xung quanh.",
+    "genres": ["Anime", "Romance", "Tình cảm", "Drama", "Bi kịch"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a52",
+    "title": "My Dress-Up Darling",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BYmJhYjgzYTQtMzMxYi00NTkyLWI2MWItNTgxNjk1NzU0YmQzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "description": "Wakana, cậu trai mê làm búp bê hina, luôn giấu sở thích của mình. Khi Marin – cô bạn xinh đẹp mê cosplay – phát hiện ra tay nghề may vá của cậu, cả hai bắt đầu hợp tác làm cosplay và dần xích lại gần nhau.",
+    "genres": ["Anime", "Romance", "Tình cảm", "Drama", "Bi kịch"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+
+  {
+    "id": "a53",
+    "title": "Haikyuu!!",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BYjYxMWFlYTAtYTk0YS00NTMxLWJjNTQtM2E0NjdhYTRhNzE4XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "description": "Hinata, cậu bé thấp nhưng đam mê bóng chuyền, gia nhập đội Karasuno và hợp tác với thiên tài cứng đầu Kageyama. Cả đội cùng nhau hướng tới đỉnh cao giải đấu quốc gia với tinh thần đồng đội rực lửa.",
+    "genres": ["Anime", "Sports", "Thể thao"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a54",
+    "title": "Kuroko's Basketball",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BYmI3NDAyZGUtYWZiZC00YWIwLTgyNDQtYjZmOGFmNTkzODYzXkEyXkFqcGc@._V1_.jpg",
+    "description": "Kuroko – ‘cầu thủ vô hình’ của Thế hệ Phép màu – bắt cặp với Kagami, một tài năng thiên bẩm, trong đội Seirin. Họ đối đầu với các ngôi sao trung học khác trong những trận bóng rổ đầy kịch tính.",
+    "genres": ["Anime", "Sports", "Thể thao"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a56",
+    "title": "Yuri on Ice",
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/vi/8/82/Yuri_on_Ice_Key_Visual.jpg",
+    "description": "Vận động viên trượt băng nghệ thuật Yuuri rơi vào khủng hoảng sau thất bại, nhưng cuộc đời cậu rẽ sang hướng mới khi thần tượng Victor quyết định làm huấn luyện viên cho mình. Họ cùng hướng tới sân khấu thế giới với những bài diễn đầy cảm xúc.",
+    "genres": ["Anime", "Sports", "Thể thao"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a57",
+    "title": "Free!",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BZjY2YWZlZmYtMmU5NC00MWZjLTk3ZTQtZWJiYmI3MmIzZjk4XkEyXkFqcGc@._V1_.jpg",
+    "description": "Haruka và những người bạn thời thơ ấu tái hợp trong câu lạc bộ bơi lội trung học. Tình bạn, cạnh tranh, và niềm đam mê với dòng nước được thể hiện qua những giải đấu bơi đầy nhiệt huyết.",
+    "genres": ["Anime", "Sports", "Thể thao"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a58",
+    "title": "Ace of Diamond",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMDkwNmU2NzYtYzA4ZS00NTRhLWIzN2ItNWI5M2Q4OGYwNTQ5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "description": "Sawamura, chàng ném bóng có phong cách ‘dị’, được mời vào trường Seidou danh tiếng. Cậu phải nỗ lực hết mình để giành vị trí trên sân, đối đầu với các đối thủ mạnh và vượt qua giới hạn bản thân.",
+    "genres": ["Anime", "Sports", "Thể thao"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a59",
+    "title": "Hajime no Ippo",
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/c/c2/Hajime_no_Ippo_1.png",
+    "description": "Ippo, cậu học sinh hiền lành chuyên bị bắt nạt, bước chân vào boxing sau khi được một võ sĩ cứu giúp. Từ đó, cậu theo đuổi con đường quyền anh, khám phá ý nghĩa của sức mạnh và lòng can đảm.",
+    "genres": ["Anime", "Sports", "Thể thao"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a60",
+    "title": "Initial D",
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a6/InitialD_vol1_Cover.jpg/250px-InitialD_vol1_Cover.jpg",
+    "description": "Takumi chỉ là cậu giao đậu phụ bình thường, nhưng những chuyến giao hàng ban đêm đã mài giũa kỹ năng đua xe đường núi. Khi các tay đua chuyên nghiệp xuất hiện, tài năng thật sự của cậu dần được hé lộ.",
+    "genres": ["Anime", "Sports", "Thể thao"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+
+  {
+    "id": "a61",
+    "title": "JoJo's Bizarre Adventure",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMzIyNzY4NTMtNmVhYS00OWFhLTkwMWMtOGFkNTdmNWU2ZDdiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "description": "Bộ truyện nhiều phần theo chân các thế hệ dòng họ Joestar trong cuộc chiến chống lại những thế lực siêu nhiên, từ ma cà rồng cho tới Stand – linh thể chiến đấu độc đáo. Mỗi phần là một chuyến phiêu lưu kỳ quái đúng nghĩa ‘bizarre’.",
+    "genres": ["Anime", "Comedy", "Hài hước"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a62",
+    "title": "Gintama",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNTMzNjE0N2ItNjFiYi00NmIzLTk1MzMtZWFjNThjMzI5MTJlXkEyXkFqcGc@._V1_.jpg",
+    "description": "Trong phiên bản Edo nơi người ngoài hành tinh xâm chiếm, Gintoki – một samurai lười, nghiện ngọt – làm đủ nghề vặt để sống qua ngày cùng đồng đội. Bộ phim là sự pha trộn giữa hài nhại, hành động và những khoảnh khắc cảm động bất ngờ.",
+    "genres": ["Anime", "Comedy", "Hài hước"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a63",
+    "title": "Mob Psycho 100",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BYzU3NDM4ZjgtY2UyMi00YTczLTgyNDEtMjBiMDJlOGUxNjcxXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "description": "Shigeo, biệt danh Mob, là cậu học sinh sở hữu năng lực siêu năng mạnh khủng khiếp nhưng chỉ muốn sống một cuộc đời bình thường. Cậu phải học cách kiểm soát cảm xúc của mình, vì khi dồn nén tới 100%, sức mạnh sẽ bùng nổ không kiểm soát.",
+    "genres": ["Anime", "Action", "Hành động"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a64",
+    "title": "One Punch Man",
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/vi/thumb/e/ea/One_Punch_Man_Vol_1.png/250px-One_Punch_Man_Vol_1.png",
+    "description": "Saitama là anh hùng có thể hạ gục mọi kẻ địch chỉ bằng một cú đấm, đến mức chán nản vì chẳng có trận đấu nào khiến anh nghiêm túc. Bộ phim vừa châm biếm siêu anh hùng, vừa mang những trận chiến hoành tráng.",
+    "genres": ["Anime"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a65",
+    "title": "The Disastrous Life of Saiki K.",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMzJhYWEyMWUtZDYwNS00NTU4LTgwODItYjBlNzEwMTc5MTc2XkEyXkFqcGc@._V1_.jpg",
+    "description": "Saiki Kusuo sở hữu hàng loạt siêu năng lực ‘bá đạo’, nhưng thứ cậu muốn chỉ là một cuộc sống yên bình. Không may là những người bạn kỳ quặc quanh cậu liên tục kéo cậu vào các tình huống dở khóc dở cười.",
+    "genres": ["Anime", "Comedy", "Hài hước"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a66",
+    "title": "The Promised Neverland",
+    "posterUrl": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1503365706i/34852836.jpg",
+    "description": "Những đứa trẻ sống trong trại trẻ mồ côi tưởng như hạnh phúc bỗng phát hiện một bí mật kinh hoàng: chúng được nuôi để làm ‘thức ăn’. Emma, Norman và Ray lập kế hoạch trốn chạy khỏi ‘thiên đường’ đầy rùng rợn ấy.",
+    "genres": ["Anime"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a67",
+    "title": "Dr. Stone",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BYzZkYjM1MWMtNTY3Mi00MTMzLTlhNmQtN2ExZjFkYzdjZmFjXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "description": "Một hiện tượng bí ẩn biến toàn nhân loại thành đá suốt hàng nghìn năm. Khi Senku tỉnh lại, cậu quyết tâm dùng khoa học để khôi phục nền văn minh từ con số 0 trong thế giới hoang dã mới.",
+    "genres": ["Anime"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a68",
+    "title": "Fire Force",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNDRhMDMzYzktYmI3My00YzBlLTkxOTMtMTUxNjZjN2NkOWQ4XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "description": "Hiện tượng ‘tự bốc cháy’ biến con người thành quái vật lửa. Shinra, chàng lính cứu hỏa có khả năng phóng lửa từ đôi chân, gia nhập Lực lượng Phòng cháy Đặc biệt để điều tra sự thật đằng sau những vụ việc này.",
+    "genres": ["Anime"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a70",
+    "title": "Dorohedoro",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BYzE2M2I0ZmYtYjMxYS00NzYzLWEzNmEtZjQ4ODhmMDNmN2MyXkEyXkFqcGc@._V1_.jpg",
+    "description": "Caiman tỉnh dậy với cái đầu thằn lằn và mất trí nhớ, chỉ biết mình bị pháp sư nguyền rủa. Cùng người bạn Nikaido, anh truy tìm kẻ đã biến mình ra nông nỗi này trong một thế giới bẩn thỉu và tàn bạo.",
+    "genres": ["Anime", "Sci-Fi", "Khoa học viễn tưởng"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+
+  {
+    "id": "a71",
+    "title": "Berserk",
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/vi/4/45/Berserk_vol01.jpg",
+    "description": "Guts, kiếm sĩ lang thang mang thanh đại kiếm khổng lồ, gia nhập băng Diều hâu của Griffith. Trong thế giới trung cổ tàn nhẫn, tham vọng, phản bội và những thế lực ma quỷ đã đẩy số phận họ vào vòng xoáy bi kịch.",
+    "genres": ["Anime", "Action", "Hành động"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a72",
+    "title": "Claymore",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BN2ZjOWM5NWEtYjkzNS00NjllLWE1YjEtNzM0ZGE4MGVjNzdlXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "description": "Trong thế giới đầy quỷ dữ Yoma, tổ chức Claymore tạo ra những chiến binh nửa người nửa Yoma để tiêu diệt chúng. Clare, một nữ chiến binh Claymore, truy đuổi kẻ thù nguy hiểm trong khi đấu tranh với chính bản chất quái vật trong mình.",
+    "genres": ["Anime", "Action", "Hành động"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a73",
+    "title": "Akame ga Kill!",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BYTQyZGQzMmUtNjcwMy00ZThiLWFmMzMtOTA0NTI3OWE0MTU0XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "description": "Tatsumi rời quê lên kinh thành với hy vọng cứu làng, nhưng nhanh chóng nhận ra sự mục ruỗng của đế quốc. Cậu gia nhập nhóm sát thủ Night Raid, sử dụng vũ khí báu vật để lật đổ chế độ tham nhũng.",
+    "genres": ["Anime", "Action", "Hành động"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a74",
+    "title": "Neon Genesis Evangelion",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BZjZjZGI3ZDQtODNmZC00NjE0LTlmYTUtOTljMWI2YjNmMTQ0XkEyXkFqcGc@._V1_.jpg",
+    "description": "Shinji được cha triệu hồi để lái robot khổng lồ Evangelion chống lại các ‘Thiên sứ’ phá hủy Trái Đất. Đằng sau những trận chiến là câu chuyện tâm lý nặng nề về cô đơn, bản ngã và mục đích tồn tại.",
+    "genres": ["Anime", "Sci-Fi", "Khoa học viễn tưởng"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a75",
+    "title": "Tengen Toppa Gurren Lagann",
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/vi/1/13/Tengen_Toppa_Gurren_Lagann_poster.jpg",
+    "description": "Simon và Kamina sống trong làng ngầm dưới đất, mơ ước vươn lên bầu trời. Khi điều khiển được robot Lagann, họ bắt đầu cuộc nổi dậy chống lại kẻ cai trị nhân loại, từ mặt đất cho đến không gian vũ trụ.",
+    "genres": ["Anime", "Sci-Fi", "Khoa học viễn tưởng"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a76",
+    "title": "Kill la Kill",
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/a/a9/Killlakillpromo.jpg/250px-Killlakillpromo.jpg",
+    "description": "Ryuko chuyển đến học viện Honnouji để điều tra cái chết của cha mình. Với thanh kéo khổng lồ và bộ đồng phục sống Kamui, cô đối đầu hội học sinh đang cai trị trường bằng sức mạnh trang phục siêu nhiên.",
+    "genres": ["Anime", "Sci-Fi", "Khoa học viễn tưởng"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a77",
+    "title": "Cowboy Bebop",
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/a/a9/Cowboy_Bebop_key_visual.jpg",
+    "description": "Trong tương lai, những thợ săn tiền thưởng rong ruổi giữa các hành tinh để truy bắt tội phạm. Tổ đội trên con tàu Bebop – gồm Spike, Jet, Faye, Ed và chú chó Ein – vừa săn tiền thưởng vừa đối mặt với quá khứ của chính mình.",
+    "genres": ["Anime", "Sci-Fi", "Khoa học viễn tưởng"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a78",
+    "title": "Samurai Champloo",
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/4/48/Samurai_Champloo_key_art.jpg",
+    "description": "Fuu thuê hai kiếm sĩ trái ngược – Mugen hoang dã và Jin điềm tĩnh – để giúp mình tìm ‘samurai mùi hoa hướng dương’. Bộ phim kết hợp phong cách Edo cổ điển với hip-hop hiện đại trong một chuyến hành trình độc đáo.",
+    "genres": ["Anime"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a79",
+    "title": "Trigun",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNjVjZDE0MzEtN2Q1Mi00YjgyLWE0NTMtMWJiNDA5MGRmMmM2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "description": "Vash the Stampede là tay súng khét tiếng bị truy nã, nhưng thực chất lại là kẻ ghét bạo lực. Anh lang thang trên hành tinh hoang mạc, vừa trốn tránh thợ săn tiền thưởng vừa cố gắng bảo vệ mọi người xung quanh.",
+    "genres": ["Anime", "Sci-Fi", "Khoa học viễn tưởng"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a80",
+    "title": "Black Lagoon",
+    "posterUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRhniYWItYOyec2OqfsXM2J7EKDhhxovXsdz8NZKbFXqorBRsK2vjme3NZF4cx25f6QDs&usqp=CAU",
+    "description": "Okajima, một nhân viên văn phòng Nhật bị bắt cóc trong chuyến công tác và sau đó bị bỏ rơi bởi chính công ty của mình. Anh quyết định gia nhập nhóm lính đánh thuê Lagoon Company, dấn thân vào thế giới ngầm đầy bạo lực và hỗn loạn.",
+    "genres": ["Anime"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+
+  {
+    "id": "a81",
+    "title": "Ghost in the Shell: Stand Alone Complex",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BY2NkZmQwOWQtNDc3Mi00MzVhLWI5NGUtNzg2ODBhMWZhNjgzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "description": "Trong tương lai nơi ranh giới giữa con người và máy móc mờ nhạt, Thiếu tá Motoko Kusanagi và đội đặc nhiệm Section 9 điều tra các vụ án mạng, khủng bố và hack não tinh vi, đồng thời đặt câu hỏi về bản chất ý thức và danh tính.",
+    "genres": ["Anime", "Sci-Fi", "Khoa học viễn tưởng"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a82",
+    "title": "Paprika",
+    "posterUrl": "https://m.media-amazon.com/images/I/91nM-blCPsL._AC_UF1000,1000_QL80_.jpg",
+    "description": "Một thiết bị cho phép con người bước vào giấc mơ bị đánh cắp, khiến ranh giới giữa mơ và thực bị phá vỡ. Bác sĩ Atsuko và bản ngã trong mơ của cô – Paprika – phải ngăn chặn thảm họa tâm lý lan rộng.",
+    "genres": ["Anime"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a83",
+    "title": "Perfect Blue",
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/vi/7/74/Poster_Perfect_Blue.jpg",
+    "description": "Mima, cựu idol chuyển sang làm diễn viên, dần mất kiểm soát trước áp lực nghề nghiệp, fan cuồng và những ảo giác lạ thường. Bộ phim đào sâu vào danh tính, sự ám ảnh và mặt tối của ngành giải trí.",
+    "genres": ["Anime"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a84",
+    "title": "The Girl Who Leapt Through Time",
+    "posterUrl": "https://i0.wp.com/gkids.com/wp-content/uploads/2025/04/GWLTT_KeyArt_Web_2025-04-15-min.jpg?fit=700%2C1024&ssl=1",
+    "description": "Makoto tình cờ có khả năng ‘nhảy’ ngược thời gian và dùng nó để sửa những rắc rối nhỏ trong cuộc sống. Nhưng càng can thiệp, cô càng nhận ra mọi hành động đều có cái giá, đặc biệt với tình bạn và tình cảm.",
+    "genres": ["Anime", "Fantasy", "Giả tưởng"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a85",
+    "title": "5 Centimeters per Second",
+    "posterUrl": "https://i0.wp.com/gkids.com/wp-content/uploads/2024/05/5CM_5Centimeters_Poster.jpg?fit=691%2C1024&ssl=1",
+    "description": "Ba chương phim kể về mối tình dang dở của Takaki và Akari, từ thời thơ ấu đến khi trưởng thành, khi khoảng cách thời gian và không gian dần kéo họ xa nhau. Nhịp rơi của hoa anh đào 5cm/s là ẩn dụ cho những người từng lỡ nhau.",
+    "genres": ["Anime", "Fantasy", "Giả tưởng"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a86",
+    "title": "The Garden of Words",
+    "posterUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJ6JTB7MLhxRtd8d_gSgxqXVP6qr3NM3supg&s",
+    "description": "Vào những ngày mưa, cậu học sinh Takao trốn học đến khu vườn để vẽ giày và gặp một người phụ nữ bí ẩn. Những cuộc gặp gỡ trong mưa giúp cả hai chữa lành nỗi cô đơn và tìm lại hướng đi trong cuộc sống.",
+    "genres": ["Anime", "Fantasy", "Giả tưởng"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a87",
+    "title": "Wolf Children",
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/9/9c/%C5%8Ckami_Kodomo_no_Ame_to_Yuki_poster.jpg",
+    "description": "Hana yêu một chàng trai người sói và sinh được hai đứa con nửa người nửa sói. Sau khi anh mất, cô một mình nuôi dạy chúng ở vùng nông thôn, để chúng tự lựa chọn con đường làm người hay làm sói của riêng mình.",
+    "genres": ["Anime", "Fantasy", "Giả tưởng"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a89",
+    "title": "The Wind Rises",
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/vi/a/a3/Kaze_Tachinu_poster.jpg",
+    "description": "Lấy cảm hứng từ cuộc đời kỹ sư Jiro Horikoshi, bộ phim kể về ước mơ chế tạo máy bay của ông trong bối cảnh Nhật Bản trước Thế chiến II, xen lẫn chuyện tình buồn cùng câu hỏi về cái giá của lý tưởng.",
+    "genres": ["Anime", "Fantasy", "Giả tưởng"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a90",
+    "title": "Belle",
+    "posterUrl": "https://m.media-amazon.com/images/I/81hbvlS6iGL._AC_UF1000,1000_QL80_.jpg",
+    "description": "Suzu, một cô gái nhút nhát ngoài đời thực, trở thành ca sĩ nổi tiếng trong thế giới ảo U với cái tên Belle. Khi gặp một sinh vật bí ẩn bị truy đuổi, cô dần khám phá nỗi đau thật sự đằng sau vẻ ngoài dữ tợn ấy.",
+    "genres": ["Anime", "Fantasy", "Giả tưởng"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a91",
+    "title": "Summer Wars",
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/vi/4/46/Summer_Wars_BD_cover.jpg",
+    "description": "Kenji, một cậu học sinh giỏi toán, vô tình bị kéo vào bữa tiệc gia đình nhà Natsuki và đồng thời là cuộc khủng hoảng trong thế giới ảo OZ, khi một AI nổi loạn đe dọa cả hệ thống hạ tầng toàn cầu.",
+    "genres": ["Anime", "Fantasy", "Giả tưởng"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a92",
+    "title": "The Tatami Galaxy",
+    "posterUrl": "https://product.hstatic.net/200000900535/product/truyen-ky-phong-4-chieu-ruoi-03-2_e1ec2f93bb8b43bb86ea24fd4597b59e.jpg",
+    "description": "Một nam sinh đại học không tên liên tục ‘reset’ đời mình qua nhiều câu lạc bộ và lựa chọn khác nhau, luôn tiếc nuối rằng mình đã không chọn con đường tốt hơn. Bộ phim là hành trình xoắn não về tuổi trẻ và hối tiếc.",
+    "genres": ["Anime", "Slice of Life", "Đời thường"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a93",
+    "title": "Ping Pong the Animation",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BNmYzMDRkMmYtZjNiZS00ZGVlLWI2NWQtMjc2NTE1OThmZTBiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "description": "Smile và Peco, hai người bạn thân chơi bóng bàn, có tài năng và tính cách trái ngược. Qua các giải đấu và thất bại, họ phải đối mặt với câu hỏi ‘vì sao mình chơi’ và ý nghĩa thật sự của đam mê.",
+    "genres": ["Anime", "Slice of Life", "Đời thường"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a94",
+    "title": "March Comes in Like a Lion",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMDJmZGZmNjQtMzE4NS00ZGRmLWFiMTQtM2EzZDhhZGNkY2FmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "description": "Rei, một kỳ thủ cờ vây shogi trẻ tuổi, vật lộn với cô đơn và gánh nặng kỳ vọng. Cuộc gặp gỡ với ba chị em nhà Kawamoto dần đem lại cho cậu hơi ấm gia đình và cơ hội hàn gắn vết thương tâm hồn.",
+    "genres": ["Anime", "Slice of Life", "Đời thường"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a95",
+    "title": "Barakamon",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMzdkYTgzZDctMGQ3OS00NWJlLTk1Y2ItYzZhNzIwOGM0YTU3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+    "description": "Sau khi nổi nóng với một nhà phê bình, họa sĩ thư pháp Seishuu Handa bị gửi ra sống ở một hòn đảo quê. Tại đây, anh dần học được sự hồn nhiên và chân thành từ lũ trẻ và dân làng, tìm lại cảm hứng sáng tạo.",
+    "genres": ["Anime", "Slice of Life", "Đời thường"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a96",
+    "title": "Hyouka",
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/1/11/Hyouka_English_poster.jpg/250px-Hyouka_English_poster.jpg",
+    "description": "Oreki Houtarou là cậu học sinh sống theo châm ngôn ‘tiết kiệm năng lượng’, nhưng bị cô bạn Chitanda kéo vào câu lạc bộ Văn học Cổ. Cả nhóm cùng nhau giải các bí ẩn nhỏ trong trường, từ đó hé lộ những câu chuyện quá khứ thú vị.",
+    "genres": ["Anime", "Slice of Life", "Đời thường"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a97",
+    "title": "Bakemonogatari",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMzc2ODJmZDItNDJkYS00OWIyLTg1YWYtMmRmZjJkZDdlMTUwXkEyXkFqcGc@._V1_.jpg",
+    "description": "Koyomi Araragi, chàng trai từng bị ma cà rồng tấn công, giúp những cô gái xung quanh mình thoát khỏi các ‘dị vật’ – hiện tượng siêu nhiên gắn với nỗi đau tâm lý. Bộ phim nổi tiếng với lời thoại dày đặc và phong cách hình ảnh độc đáo.",
+    "genres": ["Anime"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a98",
+    "title": "Monogatari Series: Second Season",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BMWE3OGFlNzktYzgwNy00OGEyLThmNDAtNjY5OWY5NGQzODliXkEyXkFqcGc@._V1_.jpg",
+    "description": "Tiếp tục câu chuyện Monogatari, phần này tập trung nhiều hơn vào các nữ nhân vật xoay quanh Araragi, mỗi người phải đối diện với ‘dị vật’ và vấn đề nội tâm của riêng mình, trong bối cảnh thế giới ngày càng hỗn loạn.",
+    "genres": ["Anime"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a99",
+    "title": "Nichijou",
+    "posterUrl": "https://upload.wikimedia.org/wikipedia/vi/9/9d/Nichijou_manga_volume_1_cover.jpg",
+    "description": "Nichijou phóng đại những khoảnh khắc đời thường đến mức phi lý: từ việc trễ học, rơi bánh, đến cô bé robot sống cùng nhà khoa học nhí. Mọi thứ đều được đẩy lên mức ‘overreaction’ siêu hài hước.",
+    "genres": ["Anime", "Slice of Life", "Đời thường"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  },
+  {
+    "id": "a100",
+    "title": "Lucky Star",
+    "posterUrl": "https://m.media-amazon.com/images/M/MV5BYWEzZWVlNmUtODk2Mi00ZTQ4LTk4ZTAtZTYwOTczMDhmNGJmXkEyXkFqcGc@._V1_QL75_UX190_CR0,2,190,281_.jpg",
+    "description": "Bộ phim theo chân nhóm nữ sinh với tính cách trái ngược, xoay quanh những chủ đề rất đời thường như ăn uống, otaku, game, anime. Không có cốt truyện lớn, chỉ là những mẩu chuyện nhỏ nhẹ nhàng, hài hước.",
+    "genres": ["Anime", "Slice of Life", "Đời thường"],
+    "trailerUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+  }
+]
